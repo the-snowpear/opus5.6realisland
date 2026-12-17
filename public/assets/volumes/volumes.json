@@ -1,0 +1,29 @@
+{
+  "world": {
+    "size": [
+      192,
+      96,
+      192
+    ],
+    "min": [
+      -576,
+      -14,
+      -512
+    ],
+    "max": [
+      576,
+      562,
+      640
+    ],
+    "distanceRange": [
+      -32,
+      96
+    ]
+  },
+  "coast": {
+    "size": 1024,
+    "extent": 1280,
+    "shoreRange": 48,
+    "depthRange": 24
+  }
+}

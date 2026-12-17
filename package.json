@@ -1,0 +1,44 @@
+{
+  "name": "canming-tianjue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "沧溟天玦 —— 海外隐世仙宗的电影级 Web 3D 场景",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "play": "node tools/play.mjs",
+    "shots": "node tools/shots.mjs",
+    "bake": "npm run bake:textures && npm run bake:terrain && npm run bake:waterfalls && npm run bake:inscriptions && npm run bake:architecture && npm run bake:flora && npm run bake:kun && npm run bake:volumes && npm run bake:fonts",
+    "bake:textures": "node tools/bake-textures.mjs",
+    "bake:terrain": "node tools/bake-terrain.mjs",
+    "bake:waterfalls": "node tools/bake-waterfalls.mjs",
+    "bake:inscriptions": "node tools/bake-inscriptions.mjs",
+    "bake:architecture": "node tools/bake-architecture.mjs",
+    "bake:flora": "node tools/bake-flora.mjs",
+    "bake:kun": "node tools/bake-kun.mjs",
+    "bake:volumes": "node tools/bake-volumes.mjs",
+    "bake:fonts": "node tools/bake-fonts.mjs"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "opentype.js": "^2.0.2",
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6",
+    "subset-font": "^2.10.0",
+    "three-mesh-bvh": "^0.10.1",
+    "vite": "^8.4.4"
+  }
+}

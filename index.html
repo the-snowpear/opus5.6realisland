@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a1417" />
+    <meta name="description" content="东海之外，天玦悬空。一座可以自由游历的仙侠隐世宗门。" />
+    <title>沧溟天玦 · 海外隐世仙宗</title>
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preload" href="/assets/fonts/brush.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div id="interface" data-idle="false" hidden></div>
+    <main id="loading" data-state="loading">
+      <p class="couplet">一玦断红尘</p>
+      <div class="jue">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <path class="jue-track" d="M238.4 35.7A168.800 168.800 0 1 0 327.4 89.3" />
+          <path class="jue-progress" pathLength="1" d="M238.4 35.7A168.800 168.800 0 1 0 327.4 89.3" />
+          <g class="jue-shards">
+            <path d="m268 26 11 5-2 12-10 2-6-9z" />
+            <path d="m300 40 8 8-4 11-9-3-2-9z" />
+            <path d="m290 8 6 4-1 7-7 1-2-6z" />
+            <path d="m328 22 5 5-3 6-6-2v-6z" />
+          </g>
+        </svg>
+        <h1>沧溟<br />天玦</h1>
+      </div>
+      <p class="couplet">万峰朝碧海</p>
+      <footer>
+        <p class="loading-status" role="status"></p>
+        <button class="loading-enter" type="button" disabled>入山</button>
+        <p class="loading-notice"></p>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "twin-west",
+    "position": [
+      -52.83,
+      19.39,
+      84
+    ],
+    "radius": 23.75
+  },
+  {
+    "id": "twin-east",
+    "position": [
+      48.33,
+      46.25,
+      55.79
+    ],
+    "radius": 20
+  },
+  {
+    "id": "west-massif",
+    "position": [
+      -163.28,
+      49.65,
+      6.78
+    ],
+    "radius": 9.5
+  },
+  {
+    "id": "east-tower",
+    "position": [
+      191.37,
+      45.58,
+      -6.62
+    ],
+    "radius": 10.25
+  },
+  {
+    "id": "east-pine",
+    "position": [
+      318.76,
+      26.56,
+      74.83
+    ],
+    "radius": 8
+  },
+  {
+    "id": "east-cliff",
+    "position": [
+      391.4,
+      16.35,
+      -33.65
+    ],
+    "radius": 8.75
+  }
+]
